@@ -4,36 +4,63 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
 body {
-margin: 0;
-height: 100vh;
-background: url('Gemini_Generated_Image_vv9tphvv9tphvv9t.jpeg') center/cover no-repeat;
-display: flex;
-justify-content: center;
-align-items: center;
-font-family: sans-serif;
+  margin: 0;
+  height: 100vh;
+  background: url('Gemini_Generated_Image_vv9tphvv9tphvv9t.jpeg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+.top-nav {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  gap: 12px;
+}
+.nav-button {
+  padding: 12px 24px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  border: none;
+  font-size: 18px;
+  font-family: inherit;
+  border-radius: 10px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.nav-button:hover,
+a.button:hover {
+  background: rgba(0, 0, 0, 0.85);
 }
 .buttons {
-display: flex;
-gap: 24px;
-flex-wrap: wrap;
-justify-content: center;
-padding: 20px;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
 }
 a.button {
-padding: 20px 40px;
-background: rgba(0, 0, 0, 0.7);
-color: #fff;
-text-decoration: none;
-font-size: 24px;
-border-radius: 12px;
-text-align: center;
+  padding: 20px 40px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  text-decoration: none;
+  font-size: 24px;
+  border-radius: 12px;
+  text-align: center;
 }
 </style>
 </head>
 <body>
-<div class="buttons">
-<a class="button" href="https://www.hcasbportal.com/firm/index.php">HEXA System</a>
-<a class="button" href="https://drive.google.com/drive/u/1/shared-with-me">E-Directory</a>
-</div>
+  <div class="top-nav">
+    <button class="nav-button" onclick="history.back()">← Back</button>
+    <a class="nav-button" href="index.html">⌂ Home</a>
+  </div>
+
+  <div class="buttons">
+    <a class="button" href="https://www.hcasbportal.com/firm/index.php">HEXA System</a>
+    <a class="button" href="https://drive.google.com/drive/u/1/shared-with-me">E-Directory</a>
+  </div>
 </body>
 </html>
